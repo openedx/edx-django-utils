@@ -6,4 +6,4 @@ updates:
     schedule:
         interval: "weekly"
     reviewers:
-      - "openedx/2u-arch-bom"
+      - "usamasadiq"
