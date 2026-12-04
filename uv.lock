@@ -726,7 +726,7 @@ resolution-markers = [
 dependencies = [
     { name = "asgiref", marker = "extra == 'group-16-edx-django-utils-django42'" },
     { name = "sqlparse", marker = "extra == 'group-16-edx-django-utils-django42'" },
-    { name = "tzdata", marker = "(sys_platform == 'win32' or extra == 'group-16-edx-django-utils-dev') and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/11/b5/f1a53dc68da6429d6e0345bb848161e2381a2e9f02700148911e8582c2b3/django-4.2.30.tar.gz", hash = "sha256:4ebc7a434e3819db6cf4b399fb5b3f536310a30e8486f08b66886840be84b37c", size = 10468707, upload-time = "2026-04-07T14:05:45.57Z" }
 wheels = [
@@ -746,7 +746,7 @@ resolution-markers = [
 dependencies = [
     { name = "asgiref", marker = "extra == 'group-16-edx-django-utils-dev' or extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test'" },
     { name = "sqlparse", marker = "extra == 'group-16-edx-django-utils-dev' or extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test'" },
-    { name = "tzdata", marker = "sys_platform == 'win32' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/02/29/a487a108caa76430c8b616aa90a6d09cf431306112c14093e6f0a7454e17/django-5.2.19.tar.gz", hash = "sha256:ad03d8abc51dbff95ebf34b27123cf0c26a3b62db7ba0cd520783686362533d1", size = 10969285, upload-time = "2026-11-03T15:22:09.468Z" }
 wheels = [
@@ -784,8 +784,8 @@ name = "doc8"
 version = "0.11.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
     { name = "pygments" },
     { name = "restructuredtext-lint" },
     { name = "stevedore" },
@@ -862,8 +862,8 @@ dev = [
     { name = "python-dateutil" },
     { name = "readme-renderer" },
     { name = "setuptools" },
-    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
     { name = "sphinx-book-theme" },
     { name = "tox" },
     { name = "tox-uv" },
@@ -896,8 +896,8 @@ doc = [
     { name = "pytest-django" },
     { name = "readme-renderer" },
     { name = "setuptools" },
-    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
     { name = "sphinx-book-theme" },
     { name = "twine" },
     { name = "wheel" },
@@ -1422,14 +1422,14 @@ html-clean = [
 
 [[package]]
 name = "lxml-html-clean"
-version = "0.4.6"
+version = "0.4.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lxml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/7e/2b7118b28d5bb69dfc4f349e1ca92334cf986601d3c809caa62cfa3bfab6/lxml_html_clean-0.4.6.tar.gz", hash = "sha256:ea9db067c3053854fd87f8d5a1cf01221dc893b54dbf6019c689052e05c64f22", size = 26385, upload-time = "2026-10-26T11:14:45.978Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/3f/0472a5f672dd958fce055a0344f7f89df930f18eb92344429e5b94e6e968/lxml_html_clean-0.4.7.tar.gz", hash = "sha256:840112c2c8a5698adf61adddc84dc978a882f4e0eb2e5639811559f9a96073e6", size = 30484, upload-time = "2026-11-26T10:31:45.298Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f5/36/4898b5e3951635846ed0e445e042fadf02b7c5e811a9e43da5b3557bc8d2/lxml_html_clean-0.4.6-py3-none-any.whl", hash = "sha256:cc037270ba500a65e7235409dcddcae8ef37300f26dea826b61d917bf0236880", size = 14952, upload-time = "2026-10-26T11:14:44.73Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/7d/48981b2d515ee26a484a505b7478ac0b03ef1084f560e752f37cc35a7452/lxml_html_clean-0.4.7-py3-none-any.whl", hash = "sha256:f93785f536c0a3fd595dabf9fc00aea2d1538ca7953227933576a3586f6f77e5", size = 16520, upload-time = "2026-11-26T10:31:44.342Z" },
 ]
 
 [[package]]
@@ -1808,13 +1808,13 @@ dependencies = [
     { name = "accessible-pygments" },
     { name = "babel" },
     { name = "beautifulsoup4" },
-    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
     { name = "jinja2" },
     { name = "pygments" },
     { name = "requests" },
-    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ae/8e/add936feaaa9dade7d5b87c6852566d85e518b38ad32224dea32ef958984/pydata_sphinx_theme-0.20.0.tar.gz", hash = "sha256:0da172d41e19a66de875f4002f7054b385372ec65763852193791e658d50bb4a", size = 5004756, upload-time = "2026-07-09T09:09:14.693Z" }
 wheels = [
@@ -2090,8 +2090,8 @@ name = "readme-renderer"
 version = "46.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
     { name = "nh3" },
     { name = "pygments" },
 ]
@@ -2132,8 +2132,8 @@ name = "restructuredtext-lint"
 version = "2.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ca/e6/eefcad2228f4124f17e01064428fbcd0ade06a274f3063ce3a126a569d6b/restructuredtext_lint-2.0.2.tar.gz", hash = "sha256:dd25209b9e0b726929d8306339faf723734a3137db382bcf27294fa18a6bc52b", size = 17494, upload-time = "2025-11-23T08:05:18.585Z" }
 wheels = [
@@ -2290,8 +2290,8 @@ version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydata-sphinx-theme" },
-    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
-    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42' or extra == 'group-16-edx-django-utils-django42' and (extra == 'group-16-edx-django-utils-doc' or extra == 'group-16-edx-django-utils-quality' or extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
+    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and extra != 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-dev' and extra == 'group-16-edx-django-utils-django42') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-doc') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-quality') or (extra == 'group-16-edx-django-utils-django42' and extra == 'group-16-edx-django-utils-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e9/8a/cb008736682b3974cae6925c54939792fe56f5a167e37984cb45d8a85d8a/sphinx_book_theme-1.4.0.tar.gz", hash = "sha256:fee3cd70573d9a8cd4ab380a3cb1f11139c24dcaa2cf47d06d7f924f1b44eaff", size = 406113, upload-time = "2026-07-19T21:23:54.183Z" }
 wheels = [
